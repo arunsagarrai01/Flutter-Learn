@@ -22,9 +22,17 @@ void main() {
 
 }*/
 
-// 
+// Questions
+// Write a program to convert the temperature to Celsius, using this formula:
+
+void main() {
+
+    double fahrenheit = 32;
+    double celsius = (fahrenheit - 32) / 1.8;
+    print(celsius);
 
 
+}
 
 
 
